@@ -1,0 +1,309 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #080817;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* CABEÇALHO */
+
+header {
+    background-color: #0b0b20;
+    padding: 22px 8%;
+    border-bottom: 1px solid #242447;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 25px;
+    color: white;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #9d4edd;
+}
+
+.menu {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #d0cfe0;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #bd70ff;
+}
+
+/* SEÇÃO PRINCIPAL */
+
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+
+    background:
+        linear-gradient(90deg, #080817 15%, rgba(8,8,23,0.7), transparent),
+        url('https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=1600');
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.destaque {
+    color: #bd70ff;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 42px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.descricao {
+    color: #c1bfd1;
+    line-height: 1.8;
+    margin-bottom: 35px;
+    max-width: 550px;
+}
+
+/* BOTÃO PRINCIPAL */
+
+.botao {
+    display: inline-block;
+    background: linear-gradient(90deg, #7928ca, #b044ff);
+    padding: 15px 25px;
+    border-radius: 5px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 25px #9d4edd80;
+}
+
+/* DESTINOS */
+
+.destinos {
+    padding: 90px 8%;
+}
+
+.titulo-secao {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.titulo-secao p {
+    color: #bd70ff;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.titulo-secao h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 30px;
+}
+
+/* CARDS */
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #12122b;
+    width: 310px;
+    border: 1px solid #29294b;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #a34cff;
+    box-shadow: 0 10px 30px #8c35ff30;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-info {
+    padding: 22px;
+}
+
+.card-info h3 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.card-info p {
+    color: #aaa9c0;
+    font-size: 13px;
+    line-height: 1.7;
+    min-height: 65px;
+}
+
+.preco {
+    display: flex;
+    flex-direction: column;
+    margin: 20px 0;
+}
+
+.preco span {
+    color: #9998b0;
+    font-size: 12px;
+}
+
+.preco strong {
+    color: #bd70ff;
+    font-size: 21px;
+}
+
+.botao-card {
+    display: block;
+    text-align: center;
+    background-color: #7928ca;
+    padding: 12px;
+    border-radius: 5px;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.botao-card:hover {
+    background-color: #a34cff;
+}
+
+/* SOBRE */
+
+.sobre {
+    padding: 90px 10%;
+    background: linear-gradient(135deg, #12122b, #1c1035);
+    text-align: center;
+}
+
+.sobre-conteudo {
+    max-width: 750px;
+    margin: auto;
+}
+
+.sobre h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.sobre p:last-child {
+    color: #c1bfd1;
+    line-height: 1.9;
+}
+
+/* RODAPÉ */
+
+footer {
+    background-color: #050510;
+    padding: 55px 10% 20px;
+    text-align: center;
+}
+
+footer > p {
+    color: #aaa9c0;
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+.creditos {
+    border-top: 1px solid #29294b;
+    margin-top: 35px;
+    padding-top: 20px;
+    color: #77768c;
+    font-size: 12px;
+    line-height: 2;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 60px 7%;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .titulo-secao h2 {
+        font-size: 23px;
+    }
+
+    .cards {
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 380px;
+    }
+
+    .sobre h2 {
+        font-size: 24px;
+    }
+}
